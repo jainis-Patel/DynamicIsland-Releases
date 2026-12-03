@@ -1,0 +1,10 @@
+{
+  "version": "0.11.4",
+  "releaseTag": "v0.11.4",
+  "channel": "stable",
+  "releaseDate": "2026-12-04T00:00:00Z",
+  "minWindowsBuild": "10.0.19041.0",
+  "installerUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.4/DynamicIsland-Setup.exe",
+  "portableUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.4/DynamicIsland-Portable.zip",
+  "releaseNotesUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.11.4"
+}
