@@ -1,0 +1,22 @@
+﻿{
+    "version":  "0.11.4",
+    "releaseTag":  "v0.11.4",
+    "channel":  "stable",
+    "releaseDate":  "2026-12-04T16:42:30Z",
+    "minWindowsBuild":  "10.0.19041.0",
+    "changelogUrl":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.11.4",
+    "summary":  "Dynamic Island v0.11.4 release for Windows 10/11.",
+    "isCritical":  false,
+    "downloads":  {
+                      "installer":  {
+                                        "url":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.4/DynamicIsland-Setup.exe",
+                                        "sha256":  "67532b402433486b389c2feeb5ad6d242bed1eeaa01a4c6e9e5b56d004c9f1b2",
+                                        "sizeBytes":  90451284
+                                    },
+                      "portable":  {
+                                       "url":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.4/DynamicIsland-Portable.zip",
+                                       "sha256":  "4b5052dfb865efc6413af87722b6977f0350b59c71cb6f0a1e293c7bc30fb79e",
+                                       "sizeBytes":  90157192
+                                   }
+                  }
+}
