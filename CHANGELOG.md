@@ -1,6 +1,10 @@
 # Changelog
 
 
+
+## [v0.11.6] - 2026-12-04
+- Published Windows x64 installer, portable archive, and signed SHA-256 manifest for Dynamic Island v0.11.6 (`stable`).
+
 ## [v0.11.5] - 2026-12-04
 - Published Windows x64 installer, portable archive, and signed SHA-256 manifest for Dynamic Island v0.11.5 (`stable`).
 

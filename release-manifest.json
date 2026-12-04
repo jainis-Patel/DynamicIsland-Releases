@@ -1,22 +1,22 @@
 {
-    "version":  "0.11.5",
-    "releaseTag":  "v0.11.5",
+    "version":  "0.11.6",
+    "releaseTag":  "v0.11.6",
     "channel":  "stable",
-    "releaseDate":  "2026-12-04T19:57:32Z",
+    "releaseDate":  "2026-12-04T20:20:11Z",
     "minWindowsBuild":  "10.0.19041.0",
-    "changelogUrl":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.11.5",
-    "summary":  "Dynamic Island v0.11.5 release for Windows 10/11.",
+    "changelogUrl":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.11.6",
+    "summary":  "Dynamic Island v0.11.6 release for Windows 10/11.",
     "isCritical":  false,
     "downloads":  {
                       "installer":  {
-                                        "url":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.5/DynamicIsland-Setup.exe",
-                                        "sha256":  "cf2364a5e3fe59d942ebfe6cc71b2734ed03e92f2a8817a28673bc1d9dc6ec5b",
-                                        "sizeBytes":  90579768
+                                        "url":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.6/DynamicIsland-Setup.exe",
+                                        "sha256":  "e9c10a5bf9452f0f2b2428062f22d098f57d97a2c7456b1701730013f5e32fe6",
+                                        "sizeBytes":  90586188
                                     },
                       "portable":  {
-                                       "url":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.5/DynamicIsland-Portable.zip",
-                                       "sha256":  "58f3ecdd523053b2a707e53c27ff10a0273161946df0c2011d06791c2b83003f",
-                                       "sizeBytes":  90284831
+                                       "url":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.6/DynamicIsland-Portable.zip",
+                                       "sha256":  "8c79c3e784372b845ac008c4d380ac69f6e959e695c152fb82e5f991357b37cc",
+                                       "sizeBytes":  90289958
                                    }
                   }
 }
