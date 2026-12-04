@@ -1,5 +1,9 @@
 # Changelog
 
+
+## [v0.11.5] - 2026-12-04
+- Published Windows x64 installer, portable archive, and signed SHA-256 manifest for Dynamic Island v0.11.5 (`stable`).
+
 All notable releases of **Dynamic Island for Windows** are documented here.
 See [GitHub Releases](https://github.com/jainis-Patel/DynamicIsland-Releases/releases) for downloadable installers and SHA-256 checksums.
 
