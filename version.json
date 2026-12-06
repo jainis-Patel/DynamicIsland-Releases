@@ -1,12 +1,12 @@
 {
-    "version":  "0.11.6",
-    "releaseTag":  "v0.11.6",
-    "channel":  "stable",
-    "releaseDate":  "2026-12-04T20:20:11Z",
-    "minWindowsBuild":  "10.0.19041.0",
-    "installerUrl":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.6/DynamicIsland-Setup.exe",
-    "installerSha256":  "e9c10a5bf9452f0f2b2428062f22d098f57d97a2c7456b1701730013f5e32fe6",
-    "portableUrl":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.6/DynamicIsland-Portable.zip",
-    "portableSha256":  "8c79c3e784372b845ac008c4d380ac69f6e959e695c152fb82e5f991357b37cc",
-    "releaseNotesUrl":  "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.11.6"
+  "version": "0.11.7",
+  "releaseTag": "v0.11.7",
+  "channel": "stable",
+  "releaseDate": "2026-12-06T06:32:17Z",
+  "minWindowsBuild": "10.0.19041.0",
+  "installerUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.7/DynamicIsland-Setup.exe",
+  "installerSha256": "f7d8868f1117d5d1913fa4d70fa562e3c865d54cd1bb0abed5374edc454e45f9",
+  "portableUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.7/DynamicIsland-Portable.zip",
+  "portableSha256": "affde71c3b35da67d1576a9df278a3ed433efe2d71ed49c53557e24d8ca89579",
+  "releaseNotesUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.11.7"
 }
