@@ -1,22 +1,22 @@
 {
-  "version": "0.11.10",
-  "releaseTag": "v0.11.10",
+  "version": "0.11.11",
+  "releaseTag": "v0.11.11",
   "channel": "stable",
-  "releaseDate": "2026-12-06T23:36:01Z",
+  "releaseDate": "2026-12-07T00:19:51Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.11.10",
-  "summary": "Dynamic Island v0.11.10 release for Windows 10/11.",
+  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.11.11",
+  "summary": "Dynamic Island v0.11.11 release for Windows 10/11.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.10/DynamicIsland-Setup.exe",
-      "sha256": "018256172adba0a5ec82eef2639b6651c304948a1068759f3e78b0f0a9f6f467",
-      "sizeBytes": 90899216
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.11/DynamicIsland-Setup.exe",
+      "sha256": "d608b263a11ae7da31cdc5c74780e5e3f0b531ded55afa91a1a85412f022484f",
+      "sizeBytes": 90897928
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.10/DynamicIsland-Portable.zip",
-      "sha256": "7e2162ceadf4e1481325b153d4924d71a950c23027963a91643d54acf4ebb9d1",
-      "sizeBytes": 90950735
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.11.11/DynamicIsland-Portable.zip",
+      "sha256": "208e618ed3d4062fe856c6ea41aaa1acccf2b73c48a2fdb96d77b3877cef845d",
+      "sizeBytes": 90950447
     }
   }
 }
