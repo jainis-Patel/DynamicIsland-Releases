@@ -1,22 +1,22 @@
 {
-  "version": "0.12.3",
-  "releaseTag": "v0.12.3",
+  "version": "0.13.0",
+  "releaseTag": "v0.13.0",
   "channel": "stable",
-  "releaseDate": "2026-12-12T17:48:41Z",
+  "releaseDate": "2026-12-12T19:58:38Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.12.3",
-  "summary": "• Fixes Windows Share Sheet integration so sharing links and files from the island opens the native Windows share panel reliably.\n• Keeps Phone Bridge sessions signed in smoothly when refreshing the page, fixes 0-byte upload progress display, and prevents clock differences from triggering false session-expired alerts.\n• Protects essential Windows background services during RAM cleanup, adds safer quick-reply clipboard restoration, and prevents the drop shelf from intercepting files dragged into Launcher or Capture Studio.\n• Improves Settings layout and controls — including full-width pet XP progress bars, wrapping Snapshot buttons without clipping, managing saved Custom Focus profiles, and toggling AI Agents in the dock.",
+  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.13.0",
+  "summary": "• Adds 6 new Cinematic Motion scenes to the full-screen Lyrics Stage (Kinetic Vortex, Kinetic Wall, Silk Ribbon, Prism Shatter, Stage Spotlight, and Starfield Warp) along with category filter tabs in the style gallery.\n• Fixes the detachable Mini Player across Light and Dark themes, prevents Showcase disc clipping, stops the Audio Output switcher from clipping at base height, and eliminates edge shadow clipping.\n• Speeds up cold startup and Liquid Glass morph animations by deferring background widgets/services until needed, removing duplicate settings reads, and bucketing GPU texture allocations.\n• Improves multi-monitor fullscreen suppression, right-edge split droplet placement, plain-lyrics playback support, and keyboard navigation across Media, AI Agents, Quick Launcher, Drop Shelf, Capture Studio, and Termi-Notch.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.12.3/DynamicIsland-Setup.exe",
-      "sha256": "11dc14851d98a967f733b71690b5a4023cbd6bbb3f7d3b4bac3cf7beda027edf",
-      "sizeBytes": 91271866
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.13.0/DynamicIsland-Setup.exe",
+      "sha256": "d17dbc35715ccae495b13a9759a14af24f4819f7dac6aecb0fd73795efb9653f",
+      "sizeBytes": 91720378
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.12.3/DynamicIsland-Portable.zip",
-      "sha256": "f5ee3463d0b9fada975e9e21fd56c433471bdaedad0f1332b30464dfa57473ba",
-      "sizeBytes": 91321330
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.13.0/DynamicIsland-Portable.zip",
+      "sha256": "5f247d0a04bca5d50c5b6734a91ec54e692c6c93cdf34047266f3ae563d1ae7c",
+      "sizeBytes": 91771975
     }
   }
 }
