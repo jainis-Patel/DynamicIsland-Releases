@@ -1,22 +1,22 @@
 {
-  "version": "0.13.0",
-  "releaseTag": "v0.13.0",
+  "version": "0.13.1",
+  "releaseTag": "v0.13.1",
   "channel": "stable",
-  "releaseDate": "2026-12-12T19:58:38Z",
+  "releaseDate": "2026-12-12T20:38:17Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.13.0",
-  "summary": "• Adds 6 new Cinematic Motion scenes to the full-screen Lyrics Stage (Kinetic Vortex, Kinetic Wall, Silk Ribbon, Prism Shatter, Stage Spotlight, and Starfield Warp) along with category filter tabs in the style gallery.\n• Fixes the detachable Mini Player across Light and Dark themes, prevents Showcase disc clipping, stops the Audio Output switcher from clipping at base height, and eliminates edge shadow clipping.\n• Speeds up cold startup and Liquid Glass morph animations by deferring background widgets/services until needed, removing duplicate settings reads, and bucketing GPU texture allocations.\n• Improves multi-monitor fullscreen suppression, right-edge split droplet placement, plain-lyrics playback support, and keyboard navigation across Media, AI Agents, Quick Launcher, Drop Shelf, Capture Studio, and Termi-Notch.",
+  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.13.1",
+  "summary": "• Completely redesigns the 6 Cinematic Motion Lyrics Stage scenes (Kinetic Vortex, Kinetic Wall, Silk Ribbon, Prism Shatter, Stage Spotlight, and Starfield Warp) with true 3D perspective camera drift, beat-onset transients, and smooth word-by-word motion.\n• Adds a live Motion Intensity slider in the Lyrics Stage Aesthetics menu so you can tune animation energy and camera movement from subtle to expressive.\n• Eliminates per-frame geometry and gradient allocations across Cinematic Motion scenes and cover-crops album art in the ambient backdrop for smoother 60–240 Hz playback.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.13.0/DynamicIsland-Setup.exe",
-      "sha256": "d17dbc35715ccae495b13a9759a14af24f4819f7dac6aecb0fd73795efb9653f",
-      "sizeBytes": 91720378
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.13.1/DynamicIsland-Setup.exe",
+      "sha256": "06a0a8d938537d4d628388b7dbe4cc68fba357bd775ed3c3317aa37944079caa",
+      "sizeBytes": 91833454
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.13.0/DynamicIsland-Portable.zip",
-      "sha256": "5f247d0a04bca5d50c5b6734a91ec54e692c6c93cdf34047266f3ae563d1ae7c",
-      "sizeBytes": 91771975
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.13.1/DynamicIsland-Portable.zip",
+      "sha256": "8f66b772ae6d1a4e011fe8fadf6c9a299e5b2e56239d0f2ac52b7e3aba63231d",
+      "sizeBytes": 91888904
     }
   }
 }
