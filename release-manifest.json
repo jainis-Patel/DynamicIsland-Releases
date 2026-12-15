@@ -1,22 +1,22 @@
 {
-  "version": "0.13.2",
-  "releaseTag": "v0.13.2",
+  "version": "1.0.0",
+  "releaseTag": "v1.0.0",
   "channel": "stable",
-  "releaseDate": "2026-12-13T21:11:07Z",
+  "releaseDate": "2026-12-15T15:17:06Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v0.13.2",
-  "summary": "• Completely redesigns the 6 Cinematic Motion Lyrics Stage scenes (Kinetic Vortex, Kinetic Wall, Silk Ribbon, Prism Shatter, Stage Spotlight, and Starfield Warp) with true 3D perspective camera drift, beat-onset transients, and smooth word-by-word motion.\n• Adds a live Motion Intensity slider in the Lyrics Stage Aesthetics menu so you can tune animation energy and camera movement from subtle to expressive.\n• Eliminates per-frame geometry and gradient allocations across Cinematic Motion scenes and cover-crops album art in the ambient backdrop for smoother 60–240 Hz playback.",
+  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.0",
+  "summary": "• Introduces the **Fluxie** brand identity across the pill, Setup & Uninstall wizards, tray menu, Phone Bridge, docs, and website while preserving 100% of existing settings, data, shortcuts, and IPC hooks.\n• Hardens updater staging, Named Pipe IPC prompt gating, Phone Bridge upload validation & PBKDF2 auth, GitHub CDN redirect checks, and per-window UIPI filtering.\n• Eliminates `GlassRenderer` GPU texture thrashing and `LyricsStage` 60–240 Hz allocations, fixes `VolumeService`/`DropletRegistry`/droplet resume concurrency bugs, and restores keyboard focusability and Light Mode contrast across floating windows.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.13.2/DynamicIsland-Setup.exe",
-      "sha256": "b1fca4118d9243f0c727f72e518afa6dc74687c504dce246ab0d13e8aa349bd7",
-      "sizeBytes": 92027282
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.0/DynamicIsland-Setup.exe",
+      "sha256": "ea7840a810660830d99a9882ad5a38f5bd960286ad0171950c49b41e7d34db1f",
+      "sizeBytes": 92090111
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v0.13.2/DynamicIsland-Portable.zip",
-      "sha256": "ff43f3667e5dde8910b7806df095af653f6a39ff8e5df421b15d3c353b52d16a",
-      "sizeBytes": 92069648
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.0/DynamicIsland-Portable.zip",
+      "sha256": "5796289afbd059d87e7e449b869d8c1bb9b715be622529eb02f03647af8d790d",
+      "sizeBytes": 92138348
     }
   }
 }
