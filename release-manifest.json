@@ -1,22 +1,22 @@
 {
-  "version": "1.0.3",
-  "releaseTag": "v1.0.3",
+  "version": "1.0.4",
+  "releaseTag": "v1.0.4",
   "channel": "stable",
-  "releaseDate": "2026-12-16T19:59:03Z",
+  "releaseDate": "2026-12-16T23:42:53Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.3",
-  "summary": "• Adds the **YouTube Cinema** Lyrics Stage scene plus a universal **YouTube Video / Cover** backdrop selector usable across all 18 stage scenes, with built-in zero-key YouTube search, URL/ID loading, per-track selection persistence, backdrop dimming, and a **Watch-Page Fallback** for embed-restricted music videos.\n• Adds independent **YouTube Audio Controls** (`Mute YT` / `Play YT Sound` toggle, `0–100%` volume slider, and playback sync toggle) alongside high-res YouTube Cover Art loading and automatic album-palette color extraction.\n• Overhauls **Chat Thread** lyrics motion, visual depth, and zero-allocation 144Hz/240Hz rendering: per-pixel scroll edge masking, live-thread unfolding, composer/typing handoffs, staggered tapbacks, animated delivery receipts, unified word-by-word karaoke sweep, audio-reactive contact header, and lyric-aware rich cards.",
+  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.4",
+  "summary": "• Overhauls the **Full-Screen Lyrics Stage** UI/UX (`v3`): shared frozen frosted glass theme (`StageTheme.xaml`), WCAG 4.5:1 adaptive album-art accent cross-fade (`StageThemeService`), and a unified `ICommand` / 5-step `Esc` dismissal layer (`StageCommandLayer`).\n• Extracts modular controls: interactive click-to-seek **StageScrubber** (with 400 ms post-seek cooldown), visual **MonitorPicker** (EDID `monitorDevicePath` persistence, `Primary Only` / `All Displays` / `Identify` monitor badges), **StyleGallery** (`Pinned` / `Recent` / live search / keyboard nav / click-to-apply), and **StagePopovers** (preset chips + virtualized font previews).\n• Adds a frosted **Right-Click Context Menu** (`StageContextMenu`) with quick Style, Display, YouTube Backdrop, Lyrics Sync, and Lock Controls actions, plus non-layered DWM hardware acceleration (`AllowsTransparency=\"False\"` + `DwmExtendFrameIntoClientArea`), Desktop Overlay peek handle, single-monitor active chrome ownership, and Tray escape-hatch controls.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.3/DynamicIsland-Setup.exe",
-      "sha256": "28e0c8e35405a34858ef98c2f8933c7b2a9ebd36c8781188a89979f062f681b3",
-      "sizeBytes": 93071217
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.4/DynamicIsland-Setup.exe",
+      "sha256": "86fc900f3e42631dd1ac3e6f2c1adf4ec69ae04c9b0c14871e9135b131b24159",
+      "sizeBytes": 93237519
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.3/DynamicIsland-Portable.zip",
-      "sha256": "52a0ddfb5953931c92737b006f1e54daee8e34a0d291f05c2e8ea146eb811824",
-      "sizeBytes": 93217838
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.4/DynamicIsland-Portable.zip",
+      "sha256": "d72b4d40de85f3fda27e19deb02164b093462494dd150084e0ad4cc92e5abde9",
+      "sizeBytes": 93392592
     }
   }
 }
