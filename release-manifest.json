@@ -1,22 +1,22 @@
 {
-  "version": "1.0.4",
-  "releaseTag": "v1.0.4",
+  "version": "1.0.5",
+  "releaseTag": "v1.0.5",
   "channel": "stable",
-  "releaseDate": "2026-12-16T23:42:53Z",
+  "releaseDate": "2026-12-17T19:17:39Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.4",
-  "summary": "• Overhauls the **Full-Screen Lyrics Stage** UI/UX (`v3`): shared frozen frosted glass theme (`StageTheme.xaml`), WCAG 4.5:1 adaptive album-art accent cross-fade (`StageThemeService`), and a unified `ICommand` / 5-step `Esc` dismissal layer (`StageCommandLayer`).\n• Extracts modular controls: interactive click-to-seek **StageScrubber** (with 400 ms post-seek cooldown), visual **MonitorPicker** (EDID `monitorDevicePath` persistence, `Primary Only` / `All Displays` / `Identify` monitor badges), **StyleGallery** (`Pinned` / `Recent` / live search / keyboard nav / click-to-apply), and **StagePopovers** (preset chips + virtualized font previews).\n• Adds a frosted **Right-Click Context Menu** (`StageContextMenu`) with quick Style, Display, YouTube Backdrop, Lyrics Sync, and Lock Controls actions, plus non-layered DWM hardware acceleration (`AllowsTransparency=\"False\"` + `DwmExtendFrameIntoClientArea`), Desktop Overlay peek handle, single-monitor active chrome ownership, and Tray escape-hatch controls.",
+  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.5",
+  "summary": "• Improves **Desktop Widgets** & **Modular Island Views** with truthful async loading/unavailable states (Storage, Battery), tighter layout bounds reservation for footer actions, and polished widget body & gallery styling.\n• Adds **Adaptive System Telemetry Polling** (`SystemPerformanceService.ComputePollingInterval`) prioritizing open HUD and pinned widgets while reducing background polling overhead, plus a `--diagnose-resource-usage` diagnostic flag in `Program.cs`.\n• Expands deterministic self-test coverage for Desktop Widget layout bounds, Storage/Battery unavailable states, and telemetry polling cadence.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.4/DynamicIsland-Setup.exe",
-      "sha256": "86fc900f3e42631dd1ac3e6f2c1adf4ec69ae04c9b0c14871e9135b131b24159",
-      "sizeBytes": 93237519
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.5/DynamicIsland-Setup.exe",
+      "sha256": "81ad626adbd9b0cd9dd7c287d76080a56629df9388110d134cadc79f5f4d4f56",
+      "sizeBytes": 93286802
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.4/DynamicIsland-Portable.zip",
-      "sha256": "d72b4d40de85f3fda27e19deb02164b093462494dd150084e0ad4cc92e5abde9",
-      "sizeBytes": 93392592
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.5/DynamicIsland-Portable.zip",
+      "sha256": "d06606f1c40dbd76354ef46e8205ab1ffd7eb012140c34b2761ea7a6227817cf",
+      "sizeBytes": 93442692
     }
   }
 }
