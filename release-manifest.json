@@ -1,22 +1,22 @@
 {
-  "version": "1.0.5",
-  "releaseTag": "v1.0.5",
+  "version": "1.0.6",
+  "releaseTag": "v1.0.6",
   "channel": "stable",
-  "releaseDate": "2026-12-17T19:17:39Z",
+  "releaseDate": "2026-12-18T19:39:50Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.5",
-  "summary": "• Improves **Desktop Widgets** & **Modular Island Views** with truthful async loading/unavailable states (Storage, Battery), tighter layout bounds reservation for footer actions, and polished widget body & gallery styling.\n• Adds **Adaptive System Telemetry Polling** (`SystemPerformanceService.ComputePollingInterval`) prioritizing open HUD and pinned widgets while reducing background polling overhead, plus a `--diagnose-resource-usage` diagnostic flag in `Program.cs`.\n• Expands deterministic self-test coverage for Desktop Widget layout bounds, Storage/Battery unavailable states, and telemetry polling cadence.",
+  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.6",
+  "summary": "• Adds **Island Voice Control** — trigger quick actions and control Fluxie hands-free with voice commands, microphone selection, live signal metering, and built-in voice settings.\n• Adds new **Weather & Audio Desktop Widgets** along with animated weather scenes, refreshed clock backdrops, and layout polish across existing desktop widgets.\n• Improves **Notifications & Activity Inspector** with clearer layouts, smoother interactions, and more reliable notification handling.\n• Refines **Themes, Settings & Everyday Windows** including updates to Droplets, Dock, Pet, and Shortcuts settings, plus safer uninstall data cleanup that protects unrelated files in shared folders.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.5/DynamicIsland-Setup.exe",
-      "sha256": "81ad626adbd9b0cd9dd7c287d76080a56629df9388110d134cadc79f5f4d4f56",
-      "sizeBytes": 93286802
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.6/DynamicIsland-Setup.exe",
+      "sha256": "167d1b015b4375d2a5a05d031898214fcea1dd4dbb1484ce4f22a0e427a284ff",
+      "sizeBytes": 94286405
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.5/DynamicIsland-Portable.zip",
-      "sha256": "d06606f1c40dbd76354ef46e8205ab1ffd7eb012140c34b2761ea7a6227817cf",
-      "sizeBytes": 93442692
+      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.6/DynamicIsland-Portable.zip",
+      "sha256": "6fead1c60009cc4299e1255aea91111a0af7ad60d3d848195e194c099f7c4ec9",
+      "sizeBytes": 94446553
     }
   }
 }
