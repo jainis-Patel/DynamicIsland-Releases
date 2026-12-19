@@ -1,22 +1,22 @@
 {
-  "version": "1.0.7",
-  "releaseTag": "v1.0.7",
+  "version": "1.0.8",
+  "releaseTag": "v1.0.8",
   "channel": "stable",
-  "releaseDate": "2026-12-19T02:37:54Z",
+  "releaseDate": "2026-12-19T02:39:40Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.0.7",
-  "summary": "• Updates GitHub repository links and auto-updater endpoints from `DynamicIsland` / `DynamicIsland-Releases` to `Fluxie` / `Fluxie-Releases`.\n• Keeps legacy repository URLs in the updater trust allowlist for seamless upgrades from earlier releases.\n• Updates website release feeds, download fallbacks, changelog links, and installer metadata to match the renamed repositories.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.0.8",
+  "summary": "• **Offline Speech & Voice Conditioning**: Adds offline speech recognition support (`OfflineSpeech`, `OfflineSpeechSession`, `RawVoiceCapture`, `VoiceConditioner`, `VoiceAudioClient`, and `SpeechChoice`), improved microphone settings, and refined voice session handling.\n• **Lyrics Stage Chat Enhancements**: Adds chat attachments, richer interactive chat thread controls, refreshed card renderers, message classification improvements, and updated scene effects.\n• **Repository & Auto-Update Fixes**: Includes updated `jainis-Patel/Fluxie` and `jainis-Patel/Fluxie-Releases` endpoints with backwards-compatible trust checks for seamless upgrades.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.7/DynamicIsland-Setup.exe",
-      "sha256": "37f942750b94d6535292168cdc3f32fa1b66a297afdf4dfb1293a0cf39e8d16d",
-      "sizeBytes": 94294337
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.8/DynamicIsland-Setup.exe",
+      "sha256": "81d2c9599cc4d312a3d9cf8a10c1cac1469bb040d890cb1450e690112df54a70",
+      "sizeBytes": 106342983
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.7/DynamicIsland-Portable.zip",
-      "sha256": "657ddd3eaa8f1b6d9c24ea31d7946383c23e93117c04e40edc28138fe9098189",
-      "sizeBytes": 94451874
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.8/DynamicIsland-Portable.zip",
+      "sha256": "6c4702325429d87d1a8c5b65a557586c0b7424988c912112088988269c402458",
+      "sizeBytes": 106553215
     }
   }
 }
