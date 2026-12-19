@@ -1,12 +1,12 @@
 {
-  "version": "1.0.6",
-  "releaseTag": "v1.0.6",
+  "version": "1.0.7",
+  "releaseTag": "v1.0.7",
   "channel": "stable",
-  "releaseDate": "2026-12-18T19:39:50Z",
+  "releaseDate": "2026-12-19T02:37:54Z",
   "minWindowsBuild": "10.0.19041.0",
-  "installerUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.6/DynamicIsland-Setup.exe",
-  "installerSha256": "167d1b015b4375d2a5a05d031898214fcea1dd4dbb1484ce4f22a0e427a284ff",
-  "portableUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.6/DynamicIsland-Portable.zip",
-  "portableSha256": "6fead1c60009cc4299e1255aea91111a0af7ad60d3d848195e194c099f7c4ec9",
-  "releaseNotesUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.6"
+  "installerUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.7/DynamicIsland-Setup.exe",
+  "installerSha256": "37f942750b94d6535292168cdc3f32fa1b66a297afdf4dfb1293a0cf39e8d16d",
+  "portableUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.7/DynamicIsland-Portable.zip",
+  "portableSha256": "657ddd3eaa8f1b6d9c24ea31d7946383c23e93117c04e40edc28138fe9098189",
+  "releaseNotesUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.0.7"
 }

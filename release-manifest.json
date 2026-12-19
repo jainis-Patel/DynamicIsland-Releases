@@ -1,22 +1,22 @@
 {
-  "version": "1.0.6",
-  "releaseTag": "v1.0.6",
+  "version": "1.0.7",
+  "releaseTag": "v1.0.7",
   "channel": "stable",
-  "releaseDate": "2026-12-18T19:39:50Z",
+  "releaseDate": "2026-12-19T02:37:54Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/tag/v1.0.6",
-  "summary": "• Adds **Island Voice Control** — trigger quick actions and control Fluxie hands-free with voice commands, microphone selection, live signal metering, and built-in voice settings.\n• Adds new **Weather & Audio Desktop Widgets** along with animated weather scenes, refreshed clock backdrops, and layout polish across existing desktop widgets.\n• Improves **Notifications & Activity Inspector** with clearer layouts, smoother interactions, and more reliable notification handling.\n• Refines **Themes, Settings & Everyday Windows** including updates to Droplets, Dock, Pet, and Shortcuts settings, plus safer uninstall data cleanup that protects unrelated files in shared folders.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.0.7",
+  "summary": "• Updates GitHub repository links and auto-updater endpoints from `DynamicIsland` / `DynamicIsland-Releases` to `Fluxie` / `Fluxie-Releases`.\n• Keeps legacy repository URLs in the updater trust allowlist for seamless upgrades from earlier releases.\n• Updates website release feeds, download fallbacks, changelog links, and installer metadata to match the renamed repositories.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.6/DynamicIsland-Setup.exe",
-      "sha256": "167d1b015b4375d2a5a05d031898214fcea1dd4dbb1484ce4f22a0e427a284ff",
-      "sizeBytes": 94286405
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.7/DynamicIsland-Setup.exe",
+      "sha256": "37f942750b94d6535292168cdc3f32fa1b66a297afdf4dfb1293a0cf39e8d16d",
+      "sizeBytes": 94294337
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/DynamicIsland-Releases/releases/download/v1.0.6/DynamicIsland-Portable.zip",
-      "sha256": "6fead1c60009cc4299e1255aea91111a0af7ad60d3d848195e194c099f7c4ec9",
-      "sizeBytes": 94446553
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.7/DynamicIsland-Portable.zip",
+      "sha256": "657ddd3eaa8f1b6d9c24ea31d7946383c23e93117c04e40edc28138fe9098189",
+      "sizeBytes": 94451874
     }
   }
 }

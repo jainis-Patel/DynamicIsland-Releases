@@ -20,6 +20,10 @@
 
 
 
+
+## [v1.0.7] - 2026-12-19
+- Published Windows x64 installer, portable archive, and signed SHA-256 manifest for Fluxie v1.0.7 (`stable`).
+
 ## [v1.0.6] - 2026-12-18
 - Published Windows x64 installer, portable archive, and signed SHA-256 manifest for Fluxie v1.0.6 (`stable`).
 
@@ -86,6 +90,7 @@ See [GitHub Releases](https://github.com/jainis-Patel/DynamicIsland-Releases/rel
 ## [v0.11.4] - 2026-12-04
 - Migrated public distribution and automatic update endpoints to `jainis-Patel/DynamicIsland-Releases`.
 - Published Windows x64 installer (`DynamicIsland-Setup.exe`), portable archive (`DynamicIsland-Portable.zip`), standalone executable (`DynamicIsland.exe`), and SHA-256 update manifest.
+
 
 
 
